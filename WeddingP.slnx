@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../weddingp.test/weddingp.Tests.csproj" Id="90f5e673-e484-4845-8f43-cc4827c73ad6" />
+  <Project Path="WeddingP.csproj" />
+</Solution>
